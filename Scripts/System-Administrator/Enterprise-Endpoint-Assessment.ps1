@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Retrieves a system information and running processes.
+    Retrieves system information and running processes.
 
 .DESCRIPTION
     Collects operating system information, start time, running processes,
