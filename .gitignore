@@ -16,3 +16,6 @@ ConsoleHost_history.txt
 
 # Editor settings
 .vscode/
+
+# Script output (contains machine-specific data)
+endpoint-inventory.csv
