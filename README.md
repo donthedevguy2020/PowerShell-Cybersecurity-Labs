@@ -14,10 +14,10 @@ A collection of PowerShell scripts and automation projects developed to strength
 | Project | Description | Status |
 |---|---|---|
 | Get-SafeProcessInventory | Retrieves running process information | Completed |
-| Event Log Threat Hunter | Performs basic network connectivity checks | Planned |
-| Security Configuration Audit | Checks selected Windows security settings | Planned |
-| Persistance Hunter | Checks selected Windows security settings | Planned |
-| Cloud Posture Check in PowerShell | | Planned|
+| Event Log Threat Hunter | Query logs for threat information | Planned |
+| Hardening Audit | Map checks to CIS benchmarks | Planned |
+| Persistance Hunter | Enumerate Run keys, scheduled tasks, services and startup folders, and differentiate against a baseline | Planned |
+| Cloud Posture Check in PowerShell | Use AWS Tools for PowerShell to scrape AD| Planned|
 
 ## Technologies
 - AWS 
