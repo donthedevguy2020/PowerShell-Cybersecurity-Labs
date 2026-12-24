@@ -1,4 +1,4 @@
-# PowerShell Cybersecurity Labs
+# DonTheDevGuy Portfolio
 
 ## Overview
 A collection of PowerShell scripts and automation projects developed to strengthen my skills in system aministration, cybersecurity, and IT operations.
@@ -14,10 +14,13 @@ A collection of PowerShell scripts and automation projects developed to strength
 | Project | Description | Status |
 |---|---|---|
 | Get-SafeProcessInventory | Retrieves running process information | Completed |
-| Network Diagnostics | Performs basic network connectivity checks | Planned |
+| Event Log Threat Hunter | Performs basic network connectivity checks | Planned |
 | Security Configuration Audit | Checks selected Windows security settings | Planned |
+| Persistance Hunter | Checks selected Windows security settings | Planned |
+| Cloud Posture Check in PowerShell | | Planned|
 
 ## Technologies
+- AWS 
 - PowerShell
 - Git
 - GitHub
